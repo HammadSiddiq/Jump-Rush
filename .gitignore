@@ -1,0 +1,105 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# =========================
+# Asset meta data cache
+# =========================
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+
+# =========================
+# Unity crash reports
+# =========================
+sysinfo.txt
+
+# =========================
+# Build outputs
+# =========================
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.app
+*.ipa
+*.xap
+*.rar
+*.zip
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.user
+*.userprefs
+*.pidb.meta
+
+# Rider
+*.sln.iml
+
+# Visual Studio
+.vs/
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# Addressables / Streaming cache
+# =========================
+AddressableAssetsData/*/AddressableAssetsBuildLog.json
+AddressableAssetsData/*/addressables_content_state.bin
+
+# =========================
+# Unity Collaborate
+# =========================
+.collabignore
+
+# =========================
+# Local environment files
+# =========================
+.env
+.env.local
+
+# =========================
+# IL2CPP / Burst artifacts
+# =========================
+.il2cpp/
+.burst/
+
+# =========================
+# Crash dumps
+# =========================
+*.dmp
